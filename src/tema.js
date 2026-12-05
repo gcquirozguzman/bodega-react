@@ -3,7 +3,7 @@
 const botonTema = document.querySelector("#tema");
 
 function ponerTema(tema) {
-  const deNoche = tema === "oscuro";
+  const deNoche = tema === "osssscuro";
   document.body.classList.toggle("oscuro", deNoche);
   botonTema.textContent = deNoche ? "☀️ Día" : "🌙 Noche";
   botonTema.setAttribute("aria-pressed", deNoche);
