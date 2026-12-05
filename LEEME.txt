@@ -1,0 +1,19 @@
+BODEGA NODI EN REACT · Semana 4
+
+El caso: Doña Rosa copia y pega el mismo HTML cada vez que agrega un producto.
+Esta semana su bodega pasa a React, hecha con componentes.
+
+Cómo empezar:
+1. Descomprime este zip.
+2. Abre la carpeta bodega-react en VS Code (Archivo > Abrir carpeta).
+3. Abre la terminal (Ctrl + ñ) y escribe:
+     npm install
+     npm run dev
+4. Abre http://localhost:5173 en Chrome.
+
+Archivos:
+- index.html     la página vacía donde React dibuja (y el botón de tema)
+- src/main.jsx   arranca React
+- src/App.jsx    la bodega: aquí trabajas los labs
+- src/App.css    el diseño (no necesitas cambiarlo)
+- src/tema.js    el tema de día y de noche (ya viene listo)
